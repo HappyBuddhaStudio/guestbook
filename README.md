@@ -1,5 +1,5 @@
-# Happy Buddha Studio – Guest guide
+# Happy Buddha Studio – Guest Book
 
-Mobile guest guide for Happy Buddha Studio (Taman Agung Hotel, Sanur, Bali), in 10 languages.
+The guest book of Happy Buddha Studio (Taman Agung Hotel, Sanur, Bali), as PDF in 10 languages.
 
-Live site: https://happybuddhastudio.github.io/guestbook/
+Site: https://happybuddhastudio.github.io/guestbook/
